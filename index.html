@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouTube Clone</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="navbar-left">
+      <button class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <a href="#" class="logo">
+        <div class="logo-icon">▶</div>
+        <span>YouTube</span>
+      </a>
+    </div>
+    
+    <div class="navbar-center">
+      <div class="search-container">
+        <input type="text" class="search-input" placeholder="Search" id="searchInput">
+        <button class="search-button">
+          <span>🔍</span>
+        </button>
+      </div>
+    </div>
+    
+    <div class="navbar-right">
+      <button class="icon-button">➕</button>
+      <button class="icon-button">🔔</button>
+      <div class="user-avatar">A</div>
+    </div>
+  </nav>
+
+  <!-- Sidebar -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-section">
+      <a href="#" class="sidebar-item active">
+        <span class="sidebar-icon">🏠</span>
+        <span>Home</span>
+      </a>
+      <a href="#" class="sidebar-item">
+        <span class="sidebar-icon">▶️</span>
+        <span>Shorts</span>
+      </a>
+      <a href="#" class="sidebar-item">
+        <span class="sidebar-icon">📺</span>
+        <span>Subscriptions</span>
+      </a>
+    </div>
+    
+    <div class="sidebar-section">
+      <a href="#" class="sidebar-item">
+        <span class="sidebar-icon">📚</span>
+        <span>Library</span>
+      </a>
+      <a href="#" class="sidebar-item">
+        <span class="sidebar-icon">🕒</span>
+        <span>History</span>
+      </a>
+      <a href="#" class="sidebar-item">
+        <span class="sidebar-icon">🎥</span>
+        <span>Your videos</span>
+      </a>
+      <a href="#" class="sidebar-item">
+        <span class="sidebar-icon">⏰</span>
+        <span>Watch later</span>
+      </a>
+      <a href="#" class="sidebar-item">
+        <span class="sidebar-icon">👍</span>
+        <span>Liked videos</span>
+      </a>
+    </div>
+    
+    <div class="sidebar-section">
+      <div class="sidebar-heading">Subscriptions</div>
+      <a href="#" class="sidebar-item">
+        <div class="channel-avatar"></div>
+        <span>Tech Channel</span>
+      </a>
+      <a href="#" class="sidebar-item">
+        <div class="channel-avatar"></div>
+        <span>Gaming Hub</span>
+      </a>
+      <a href="#" class="sidebar-item">
+        <div class="channel-avatar"></div>
+        <span>Music Studio</span>
+      </a>
+      <a href="#" class="sidebar-item">
+        <div class="channel-avatar"></div>
+        <span>Cooking Pro</span>
+      </a>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main-content" id="mainContent">
+    <!-- Video Grid -->
+    <div class="video-grid" id="videoGrid"></div>
+
+    <!-- Shorts Section -->
+    <section class="shorts-section">
+      <div class="shorts-header">
+        <span class="shorts-icon">▶️</span>
+        <h2>Shorts</h2>
+      </div>
+      <div class="shorts-container" id="shortsContainer"></div>
+    </section>
+
+    <!-- More Videos -->
+    <div class="video-grid" id="moreVideosGrid"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
