@@ -1,118 +1,136 @@
 // Video data
 const videos = [
   {
-    title: "Building a Modern Web Application with JavaScript",
-    channel: "Code Masters",
+    title: "Jasper The Dragon Lord",
+    channel: "Anime Masters",
     views: "1.2M views",
     time: "3 days ago",
-    duration: "15:32"
+    duration: "15:32",
+    thumbnail: "mythical-dragon-beast-anime-style.jpg"
   },
   {
-    title: "10 Advanced CSS Techniques You Should Know",
-    channel: "Design Academy",
+    title: "The all new Lamborghini ventaq",
+    channel: "super cars",
     views: "856K views",
     time: "1 week ago",
-    duration: "12:45"
+    duration: "12:45",
+    thumbnail: "futuristic-exploration-dubai-s-evolving-cityscape.jpg"
   },
   {
-    title: "The Complete Guide to React Hooks in 2024",
-    channel: "Dev Education",
+    title: "All Class Awakening God Slayer",
+    channel: "HIYTS",
     views: "2.1M views",
     time: "2 weeks ago",
-    duration: "22:18"
+    duration: "22:18",
+    thumbnail: "mythical-dragon-beast-anime-style (1).jpg"
   },
   {
-    title: "Mastering TypeScript: From Beginner to Pro",
-    channel: "Code Masters",
+    title: "JUJUTSU KAISEN S3",
+    channel: "Anime lovers",
     views: "945K views",
     time: "1 month ago",
-    duration: "18:29"
+    duration: "18:29",
+    thumbnail: "JUJUTSU KAISEN - Apple TV.jpeg"
   },
   {
-    title: "UI/UX Design Principles for Developers",
-    channel: "Design Academy",
+    title: "Solo Leveling S3",
+    channel: "Jaspers Hub",
     views: "673K views",
     time: "3 weeks ago",
-    duration: "14:56"
+    duration: "14:56",
+    thumbnail: "Wallpaper 😄.jpeg"
   },
   {
-    title: "Node.js Best Practices and Performance Tips",
+    title: "Zoro Best Fight Scenes",
     channel: "Backend Bytes",
     views: "1.5M views",
     time: "5 days ago",
-    duration: "20:12"
+    duration: "20:12",
+    thumbnail: "download (2).jpeg"
   }
 ];
 
 const shorts = [
   {
-    title: "Quick CSS Flex Trick",
-    views: "2.3M views"
+    title: "Tap Tap!!",
+    views: "2.3M views",
+    thumbnail: "YouTube thumbnail _ Earing _ thumbnail _ Youtube Shorts _ Instagram Reels.jpeg"
   },
   {
-    title: "JavaScript One-Liner Magic",
-    views: "1.8M views"
+    title: "Ordeal",
+    views: "1.8M views",
+    thumbnail: "photo_2026-01-20_12-03-52.jpg"
   },
   {
-    title: "Design System Setup in 60s",
-    views: "987K views"
+    title: "Che Faces His Uncle",
+    views: "987K views",
+    thumbnail: "photo_2026-01-20_12-05-09.jpg"
   },
   {
-    title: "Git Commands You Need",
-    views: "1.2M views"
+    title: "Thanatos Is Back!!",
+    views: "1.2M views",
+    thumbnail: "photo_2026-01-20_12-06-55.jpg"
   },
   {
-    title: "API Error Handling Tip",
-    views: "756K views"
+    title: "Lord Kofi Akan At His Peak",
+    views: "756K views",
+    thumbnail: "photo_2026-01-20_12-06-49.jpg"
   },
   {
-    title: "React Performance Hack",
-    views: "1.9M views"
+    title: "4th Lord Abijah",
+    views: "1.9M views",
+    thumbnail: "photo_2026-01-20_12-06-59.jpg"
   }
 ];
 
 const moreVideos = [
   {
-    title: "Full Stack Development Roadmap 2024",
+    title: "GOJO X SUKUNA",
     channel: "Career Coder",
     views: "3.2M views",
     time: "1 day ago",
-    duration: "25:43"
+    duration: "25:43",
+    thumbnail: "download (3).jpeg"
   },
   {
-    title: "Database Design Patterns Explained",
+    title: "AKAZA !!",
     channel: "Backend Bytes",
     views: "1.1M views",
     time: "4 days ago",
-    duration: "17:38"
+    duration: "17:38",
+    thumbnail: "Cosplay Costumes, Cosplay Shoes, Cosplay Wigs Latest & Greatest - CosplayClass_.jpeg"
   },
   {
-    title: "Modern JavaScript Features You Must Learn",
+    title: "Demon Slayer Infinity Castle Part 2",
     channel: "Dev Education",
     views: "2.8M views",
     time: "6 days ago",
-    duration: "19:22"
+    duration: "19:22",
+    thumbnail: "download (5).jpeg"
   },
   {
-    title: "CSS Grid vs Flexbox: When to Use Each",
+    title: "Why Sukuna is So Strong",
     channel: "Design Academy",
     views: "1.6M views",
     time: "2 weeks ago",
-    duration: "13:54"
+    duration: "13:54",
+    thumbnail: "amv thumbnail.jpeg"
   },
   {
-    title: "Building RESTful APIs with Express",
+    title: "Naruto s5",
     channel: "Backend Bytes",
     views: "892K views",
     time: "1 week ago",
-    duration: "21:07"
+    duration: "21:07",
+    thumbnail: "download (7).jpeg"
   },
   {
-    title: "Web Security Fundamentals Every Dev Should Know",
+    title: "AOT IS BACK!!",
     channel: "Security First",
     views: "1.4M views",
     time: "3 days ago",
-    duration: "16:31"
+    duration: "16:31",
+    thumbnail: "Attack On Titan Wallpaper 4K Pc Gallery.jpeg"
   }
 ];
 
@@ -121,7 +139,7 @@ function createVideoCard(video) {
   return `
     <div class="video-card">
       <div class="video-thumbnail">
-        <div class="thumbnail-image">▶</div>
+        <img src="${video.thumbnail}" alt="${video.title}">
         <span class="duration-badge">${video.duration}</span>
       </div>
       <div class="video-info">
@@ -138,11 +156,14 @@ function createVideoCard(video) {
   `;
 }
 
+
 // Render short card
 function createShortCard(short) {
   return `
     <div class="short-card">
-      <div class="short-thumbnail">▶️</div>
+      <div class="short-thumbnail">
+        <img src="${short.thumbnail}" alt="${short.title}">
+      </div>
       <div class="short-title">${short.title}</div>
       <div class="short-views">${short.views}</div>
     </div>
